@@ -25,7 +25,7 @@ Used **Claude AI** to co-develop complex VBA logic through prompt engineering.
 - Dynamic pivot automation  
 - Code optimization  
 - Faster development cycle
-- 
+  
 ## Automated ETL Pipeline
 A custom VBA module handles complete **ETL (Extract, Transform, Load)** operations.
 
@@ -37,7 +37,7 @@ A custom VBA module handles complete **ETL (Extract, Transform, Load)** operatio
 - Currency formatting  
 - Data validation  
 - Structured table creation
-- 
+
 ## Dynamic Pivot Table Engine
 Programmatically generates pivot tables using VBA that automatically refresh when new data is added.
 
@@ -94,7 +94,7 @@ Macro-enabled buttons execute the full workflow instantly.
 5. Refresh charts automatically  
 6. Update executive dashboard  
 7. Deliver insights instantly
-8. 
+ 
 # Business Value
 This project solves real business pain points:
 - Saves hours of manual reporting work  
